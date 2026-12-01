@@ -47,7 +47,7 @@ Os ficheiros .txt do rádio são metadados (início, fim, duração), não trans
 O notebook pode ser executado directamente no Kaggle:
 
 1. Importar o notebook a partir deste repositório: no Kaggle, Code → New Notebook → File → Import Notebook → colar o URL do ficheiro TartanAviation_Analise_Espaco_Terminal.ipynb deste repositório.
-2. Anexar os dados: Add Input → Upload → dataset criado a partir das pastas data (27 CSVs) e frames (10 imagens) deste repositório; os ficheiros ficam disponíveis em /kaggle/input/.
+2. Anexar os dados: Add Input → Upload → dataset criado a partir das pastas data (28 CSVs), frames (10 imagens) e frames_solo (7 imagens) deste repositório; os ficheiros ficam disponíveis em /kaggle/input/. A célula I2 detecta o ambiente: sem o vídeo 2 (10,8 GB, não descarregado pelas células STEP) usa automaticamente as imagens pré-extraídas de frames_solo e a tabela data/df_solo.csv.
 3. Ligar a Internet nas definições do notebook (necessário para o pip install e para os downloads com os scripts oficiais do dataset).
 4. Executar todas as células (Save & Run All) e publicar, com o título TartanAviation — Operações Aéreas no Espaço Terminal (visão, rádio ATC, ADS-B).
 
