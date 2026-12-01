@@ -39,7 +39,7 @@ Os ficheiros .txt do rádio são metadados (início, fim, duração), não trans
 
 1. Importar o notebook no Databricks (ou noutro ambiente Jupyter) e executar a célula de instalação (%pip) ou instalar as dependências com pip install -r requirements.txt.
 2. Descarregar as amostras do dataset com os scripts oficiais do repo castacks/TartanAviation (ta_download e ta_run, apenas Python standard library, retomáveis, com opção de dry run). O notebook descarrega para /tmp/tartan_aviation: amostra de visão KAGC, dia de rádio KBTP e cenas ADS-B processed. O dataset completo (na ordem dos terabytes) obtém-se com os mesmos scripts; os CSV deste repositório contêm todas as linhas e variáveis das tabelas produzidas pela análise.
-3. Executar as células por ordem; cada célula documenta objectivo, inputs, outputs e notas honestas.
+3. Executar as células por ordem; cada célula documenta objectivo, inputs, outputs e nota.
 
 ## Kaggle
 
@@ -54,7 +54,7 @@ O notebook pode ser executado directamente no Kaggle:
 
 Dataset: castacks/TartanAviation, Carnegie Mellon University, licença CC BY 4.0. Recolha 2020 a 2023 em KAGC (com torre) e KBTP (sem torre), Pittsburgh.
 
-## Notas honestas
+## Nota
 
 * A análise local usa amostras do dataset (1 vídeo de visão, 1 dia de rádio, 500 de 36.305 cenas ADS-B); os CSV incluem todas as linhas dessas amostras.
 * Os bins junto à pista têm valores congelados de interpolação (holds) do ADS-B processed.
