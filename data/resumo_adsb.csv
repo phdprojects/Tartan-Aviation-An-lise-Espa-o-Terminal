@@ -1,0 +1,8 @@
+,grandeza,valor
+0,"Posição da aeronave (lat, lon)","40.37066, -79.83384"
+1,"Sensor (lat, lon)","40.35142, -79.92391"
+2,"Offsets da aeronave ao sensor (norte / este, m)",2140.3 / 7649.7
+3,Altitude MSL da aeronave,1242.1 m (4075 pés)
+4,Altitude relativa ao sensor,860.6 m (2823 pés)
+5,Distância 3D ao sensor,7989.9 m (4.31 nm)
+6,Elevação implícita do sensor (MSL − relativa),381.5 m (1252 pés) — elevação real de KAGC ≈ 1252 pés

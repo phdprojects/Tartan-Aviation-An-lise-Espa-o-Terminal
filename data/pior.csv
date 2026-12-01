@@ -1,0 +1,6 @@
+,video_name,aircraft,visibility,mist,fog,haze,sky_cover_l1,cloud_height_l1,rain,snow,data
+240,1_2022-11-18-07-00-32,2,1.75,False,False,False,FEW,1500,False,True,2022-11-18
+241,0_2022-11-18-07-12-25,2,1.75,False,False,False,FEW,1500,False,True,2022-11-18
+242,1_2022-11-18-07-23-33,1,1.75,False,False,False,FEW,1500,False,True,2022-11-18
+243,0_2022-11-18-07-23-33,1,1.75,False,False,False,FEW,1500,False,True,2022-11-18
+244,0_2022-11-18-07-29-05,1,1.75,False,False,False,FEW,1500,False,True,2022-11-18

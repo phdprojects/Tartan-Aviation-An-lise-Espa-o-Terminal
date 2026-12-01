@@ -1,0 +1,6 @@
+opencv-python-headless
+seaborn
+faster-whisper
+scikit-learn
+pandas
+numpy

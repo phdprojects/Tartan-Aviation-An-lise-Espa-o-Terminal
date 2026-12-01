@@ -1,0 +1,6 @@
+,classe,n,vel_media_ms,dz_medio_km,duracao_media_s,percentagem
+0,Altitude constante (circuito/passagem),311,34.7,-0.004,168.0,29.8
+1,Aproximação/aterragem,297,51.7,-0.321,268.0,28.5
+2,Descida em trânsito,195,64.2,-0.237,209.0,18.7
+3,Subida em trânsito,140,43.7,0.348,267.0,13.4
+4,Descolagem/climb-out,100,42.2,0.456,271.0,9.6

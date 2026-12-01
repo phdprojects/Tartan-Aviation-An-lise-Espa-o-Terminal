@@ -1,0 +1,3 @@
+,acuracia,f1_macro
+LogisticRegression (scaler),0.823,0.786
+RandomForest (200 árvores),1.0,1.0
