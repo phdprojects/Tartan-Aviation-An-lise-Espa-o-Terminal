@@ -1,5 +1,7 @@
 # TartanAviation — Operações Aéreas no Espaço Terminal
 
+Publicado no Kaggle: https://www.kaggle.com/code/gonaldomichael/tartanaviation-opera-es-a-reas-no-espa-o-terminal
+
 Pipeline de análise de operações aéreas no espaço terminal com o dataset TartanAviation (Carnegie Mellon University, repo castacks/TartanAviation). Três modalidades sincronizadas: visão (cerca de 3,1 milhões de imagens em 550 vídeos de KAGC com bounding boxes de aeronaves, distância e tipo), rádio ATC (cerca de 3.374 horas em 677 arquivos diários, KAGC e KBTP) e trajectórias ADS-B (661 dias com posição, altitude, velocidade e rumo). Recolha em dois aeroportos perto de Pittsburgh: KAGC (Allegheny County Airport, com torre) e KBTP (Pittsburgh-Butler Regional Airport, sem torre), entre 2020 e 2023. Licença de dados CC BY 4.0.
 
 ## História do projecto
@@ -44,7 +46,9 @@ Os ficheiros .txt do rádio são metadados (início, fim, duração), não trans
 
 ## Kaggle
 
-O notebook pode ser executado directamente no Kaggle:
+O estudo está publicado no Kaggle: https://www.kaggle.com/code/gonaldomichael/tartanaviation-opera-es-a-reas-no-espa-o-terminal
+
+Para reproduzir a partir deste repositório, o notebook também pode ser executado directamente no Kaggle:
 
 1. Importar o notebook a partir deste repositório: no Kaggle, Code → New Notebook → File → Import Notebook → colar o URL do ficheiro TartanAviation_Analise_Espaco_Terminal.ipynb deste repositório.
 2. Anexar os dados: Add Input → Upload → dataset criado a partir das pastas data (28 CSVs), frames (10 imagens) e frames_solo (7 imagens) deste repositório; os ficheiros ficam disponíveis em /kaggle/input/. A célula I2 detecta o ambiente: sem o vídeo 2 (10,8 GB, não descarregado pelas células STEP) usa automaticamente as imagens pré-extraídas de frames_solo e a tabela data/df_solo.csv.
