@@ -15,6 +15,7 @@ Construir um pipeline de dados completo sobre operações aéreas no espaço ter
 * TartanAviation_Analise_Espaco_Terminal.ipynb: análise completa, célula a célula (Databricks)
 * data: todos os resultados em CSV, com todas as linhas e variáveis (trajectórias classificadas, registos de aproximação e descolagem, perfis, detecções de visão, clips de rádio, estrutura do áudio, estatísticas oficiais do dataset, meteorologia, transcrição ASR, resultados de ML)
 * frames: 10 imagens dos voos com as caixas de detecção do dataset (Pilatus PC-12/47E em aproximação a KAGC)
+* frames_solo: 7 imagens dos frames finais do vídeo 1_2022-09-09-13-14-17, do instante em que o snapshot ADS-B regista 3 aeronaves estacionadas no solo de KAGC (a 79, 266 e 602 m da câmara, sem caixa: o dataset não rotula aeronaves no solo)
 * requirements.txt: dependências
 
 ## As sete perguntas de investigação
