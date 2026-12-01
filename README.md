@@ -41,6 +41,15 @@ Os ficheiros .txt do rádio são metadados (início, fim, duração), não trans
 2. Descarregar as amostras do dataset com os scripts oficiais do repo castacks/TartanAviation (ta_download e ta_run, apenas Python standard library, retomáveis, com opção de dry run). O notebook descarrega para /tmp/tartan_aviation: amostra de visão KAGC, dia de rádio KBTP e cenas ADS-B processed. O dataset completo (na ordem dos terabytes) obtém-se com os mesmos scripts; os CSV deste repositório contêm todas as linhas e variáveis das tabelas produzidas pela análise.
 3. Executar as células por ordem; cada célula documenta objectivo, inputs, outputs e notas honestas.
 
+## Kaggle
+
+O notebook pode ser executado directamente no Kaggle:
+
+1. Importar o notebook a partir deste repositório: no Kaggle, Code → New Notebook → File → Import Notebook → colar o URL do ficheiro TartanAviation_Analise_Espaco_Terminal.ipynb deste repositório.
+2. Anexar os dados: Add Input → Upload → dataset criado a partir das pastas data (27 CSVs) e frames (10 imagens) deste repositório; os ficheiros ficam disponíveis em /kaggle/input/.
+3. Ligar a Internet nas definições do notebook (necessário para o pip install e para os downloads com os scripts oficiais do dataset).
+4. Executar todas as células (Save & Run All) e publicar, com o título TartanAviation — Operações Aéreas no Espaço Terminal (visão, rádio ATC, ADS-B).
+
 ## Dataset e citação
 
 Dataset: castacks/TartanAviation, Carnegie Mellon University, licença CC BY 4.0. Recolha 2020 a 2023 em KAGC (com torre) e KBTP (sem torre), Pittsburgh.
